@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dfe817513d4ceb4fa901c40b8f5a459, type: 3}
+  m_Name: Wooden Arrow
+  m_EditorClassIdentifier: 
+  itemId: wooden_arrow
+  displayName: Wooden Arrow
+  icon: {fileID: 21300000, guid: fda71092d79164e45a34c03d3d367dc9, type: 3}

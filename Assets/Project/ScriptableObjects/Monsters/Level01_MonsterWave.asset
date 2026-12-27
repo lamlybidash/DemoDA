@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9898a13d0e94bbc40bb18d3b8bf99d42, type: 3}
+  m_Name: Level01_MonsterWave
+  m_EditorClassIdentifier: 
+  normalMonsterCount: 10
+  normalMonsters:
+  - monsterPrefab: {fileID: 3301554568521347489, guid: 660052cd5d705884c8e3b3b3510b8ec2, type: 3}
+    weight: 3
+  - monsterPrefab: {fileID: 3680139627230456189, guid: d9131b924bcf8094ab7e0e9601a97295, type: 3}
+    weight: 3
+  bossPrefab: {fileID: 5599660642640487301, guid: d6c153f3a04c40a42b2a3c2c29b27414, type: 3}
