@@ -8,10 +8,15 @@ public class GameManager : MonoBehaviour
     [Header("Managers")]
     [SerializeField] private SceneLoader sceneLoader;
     [SerializeField] private AudioSettingsManager audioSettingsManager;
-
+   
     public SceneLoader SceneLoader => sceneLoader;
-
     public AudioSettingsManager AudioSettings => audioSettingsManager;
+
+
+    // Character Selection
+    public CharacterConfig SelectedCharacter { get; private set; }
+    //public CharacterSkinData SelectedSkin { get; private set; }
+
 
     private void Awake()
     {
@@ -68,6 +73,31 @@ public class GameManager : MonoBehaviour
         {
             sceneLoader.LoadMainMenu();
         }
+    }
+
+    public void SetSelectedCharacter(CharacterConfig character)//, CharacterSkinData skin)
+    {
+        if (character == null)
+        {
+            Debug.LogError(
+                "GameManager: Selected character is null."
+            );
+
+            return;
+        }
+
+        
+        //if (skin == null)
+        //{
+        //    Debug.LogError(
+        //        "GameManager: Selected skin is null."
+        //    );
+
+        //    return;
+        //}
+
+        SelectedCharacter = character;
+        //SelectedSkin = skin;
     }
 
     public void QuitGame()

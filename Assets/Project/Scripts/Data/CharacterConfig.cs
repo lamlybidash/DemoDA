@@ -1,70 +1,44 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-[Serializable]
-public class CharacterSkinData
-{
-    [Header("Skin Information")]
-    [SerializeField] private string skinId;
-    [SerializeField] private string skinName;
-
-    [TextArea(2, 5)]
-    [SerializeField] private string description;
-
-    [Header("Skin Images")]
-    [SerializeField] private Sprite avatar;
-    [SerializeField] private Sprite fullBodyImage;
-
-    [Header("Unlock")]
-    [SerializeField] private bool unlockedByDefault = true;
-
-    public string SkinId => skinId;
-    public string SkinName => skinName;
-    public string Description => description;
-    public Sprite Avatar => avatar;
-    public Sprite FullBodyImage => fullBodyImage;
-    public bool UnlockedByDefault => unlockedByDefault;
-}
-
-[CreateAssetMenu(fileName = "NewCharacterConfig", menuName = "Game/Character/Character Config")]
+[CreateAssetMenu(
+    fileName = "NewCharacter",
+    menuName = "Game/Character/Character Config"
+)]
 public class CharacterConfig : ScriptableObject
 {
     [Header("Character Information")]
-    [SerializeField] private string characterId;
+    [SerializeField] private int id;
     [SerializeField] private string characterName;
 
-    [Header("Character Images")]
-    [SerializeField] private Sprite avatar;
-    [SerializeField] private Sprite fullBodyImage;
+    [Header("Attributes")]
+    [SerializeField, Range(0f, 1f)]
+    private float attribute1;
 
-    [Header("Character Stats")]
-    [SerializeField, Range(0f, 100f)]
-    private float power = 50f;
+    [SerializeField, Range(0f, 1f)]
+    private float attribute2;
 
-    [SerializeField, Range(0f, 100f)]
-    private float baseHealth = 50f;
+    [SerializeField, Range(0f, 1f)]
+    private float attribute3;
 
-    [SerializeField, Range(0f, 100f)]
-    private float luck = 50f;
+    [Header("Images")]
+    [SerializeField] private Sprite faceImage;
+    [SerializeField] private Sprite fullImage;
 
-    [Header("Unlock")]
-    [SerializeField] private bool unlockedByDefault = true;
+    [Header("Skin IDs")]
+    [SerializeField]
+    private List<int> skinIds = new List<int>();
 
-    [Header("Skins")]
-    [SerializeField] private List<CharacterSkinData> skins = new List<CharacterSkinData>();
+    public int Id => id;
 
-    public string CharacterId => characterId;
     public string CharacterName => characterName;
 
-    public Sprite Avatar => avatar;
-    public Sprite FullBodyImage => fullBodyImage;
+    public float Attribute1 => attribute1;
+    public float Attribute2 => attribute2;
+    public float Attribute3 => attribute3;
 
-    public float Power => power;
-    public float BaseHealth => baseHealth;
-    public float Luck => luck;
+    public Sprite FaceImage => faceImage;
+    public Sprite FullImage => fullImage;
 
-    public bool UnlockedByDefault => unlockedByDefault;
-
-    public IReadOnlyList<CharacterSkinData> Skins => skins;
+    public IReadOnlyList<int> SkinIds => skinIds;
 }

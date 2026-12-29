@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0f0daa5e8eb8974bbd4b32a2ce9feb5, type: 3}
+  m_Name: CharacterDatabase
+  m_EditorClassIdentifier: 
+  characters:
+  - {fileID: 11400000, guid: a45816cb9a79940409ec54c0b083751b, type: 2}
+  - {fileID: 11400000, guid: 6eb3628a940978d4da9f7a72d854631a, type: 2}
+  - {fileID: 11400000, guid: f138ade57efe9f44db666662c2c877a6, type: 2}
+  - {fileID: 11400000, guid: e837caad0f938e546a1f7d5f6ede5395, type: 2}
+  - {fileID: 11400000, guid: 1c8270f9829182a41990fd1aac7e84fe, type: 2}
+  skins:
+  - {fileID: 11400000, guid: e3f23a713cf1a5b4fbc6428c33005122, type: 2}
+  - {fileID: 11400000, guid: 02a8528db998cc84ea0177a11b8d16d0, type: 2}
+  - {fileID: 11400000, guid: 293c2ddb10ef22a4998d6dee558dc523, type: 2}
+  - {fileID: 11400000, guid: 3d04ca4024c196c4a895651bb11d6a5f, type: 2}
+  - {fileID: 11400000, guid: 303c770ff59a7b047a2f41f07228b878, type: 2}
+  - {fileID: 11400000, guid: 5a74bf87d90d31f46bc103c94dab5943, type: 2}
+  - {fileID: 11400000, guid: 9d5d901eb172ef242898d80d123b0b2c, type: 2}
+  - {fileID: 11400000, guid: 3390f424b5bf1404295b919590566f7a, type: 2}

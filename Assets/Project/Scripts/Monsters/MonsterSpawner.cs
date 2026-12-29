@@ -277,22 +277,14 @@ public class MonsterSpawner : MonoBehaviour
     {
         if (gridManager == null || waveConfig == null)
         {
-            Debug.LogError(
-                "[MonsterSpawner] Missing required references.",
-                this);
-
+            Debug.LogError("[MonsterSpawner] Missing required references.", this);
             return false;
         }
-
         if (!gridManager.IsInitialized)
         {
-            Debug.LogError(
-                "[MonsterSpawner] GridManager is not initialized.",
-                this);
-
+            Debug.LogError("[MonsterSpawner] GridManager is not initialized.", this);
             return false;
         }
-
         return true;
     }
 }

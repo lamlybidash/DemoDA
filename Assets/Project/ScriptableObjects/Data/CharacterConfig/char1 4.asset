@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55b2301fa2bf16e4b95a538c1ee1fea3, type: 3}
+  m_Name: char1 4
+  m_EditorClassIdentifier: 
+  id: 4
+  characterName: "Th\u1ECD"
+  attribute1: 0.45
+  attribute2: 1
+  attribute3: 0.229
+  faceImage: {fileID: 21300000, guid: 391db9962e6259147a8b171bf0ea14ae, type: 3}
+  fullImage: {fileID: 21300000, guid: 1dd905ad44559214ba75e2cb980c3a82, type: 3}
+  skinIds: 

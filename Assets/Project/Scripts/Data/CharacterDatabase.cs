@@ -7,22 +7,43 @@ using UnityEngine;
 )]
 public class CharacterDatabase : ScriptableObject
 {
+    [Header("Characters")]
     [SerializeField]
     private List<CharacterConfig> characters =
         new List<CharacterConfig>();
 
-    public IReadOnlyList<CharacterConfig> Characters => characters;
+    [Header("Skins")]
+    [SerializeField]
+    private List<SkinConfig> skins =
+        new List<SkinConfig>();
 
-    public CharacterConfig GetCharacterById(string characterId)
+    public IReadOnlyList<CharacterConfig> Characters =>
+        characters;
+
+    public IReadOnlyList<SkinConfig> Skins =>
+        skins;
+
+    public CharacterConfig GetCharacterById(int id)
     {
         for (int i = 0; i < characters.Count; i++)
         {
-            CharacterConfig character = characters[i];
-
-            if (character != null &&
-                character.CharacterId == characterId)
+            if (characters[i] != null &&
+                characters[i].Id == id)
             {
-                return character;
+                return characters[i];
+            }
+        }
+
+        return null;
+    }
+
+    public SkinConfig GetSkinById(int id)
+    {
+        for (int i = 0; i < skins.Count; i++)
+        {
+            if (skins[i] != null && skins[i].Id == id)
+            {
+                return skins[i];
             }
         }
 

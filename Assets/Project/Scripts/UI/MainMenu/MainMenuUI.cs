@@ -78,7 +78,14 @@ public class MainMenuUI : MonoBehaviour
             return;
         }
 
-        GameManager.Instance.StartGame();
+        if (GameManager.Instance.SceneLoader == null)
+        {
+            Debug.LogError("MainMenuUI: SceneLoader not found.");
+            return;
+        }
+
+        GameManager.Instance.SceneLoader
+            .LoadCharacterSelection();
     }
 
     public void OnShopButtonClicked()

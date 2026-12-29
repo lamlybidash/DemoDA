@@ -8,6 +8,7 @@ public class SceneLoader : MonoBehaviour
     [Header("Scene Names")]
     [SerializeField] private string mainMenuSceneName = "MainMenu";
     [SerializeField] private string gameplaySceneName = "Gameplay";
+    [SerializeField] private string characterSelectionSceneName = "CharacterSelection";
 
     [Header("Loading Settings")]
     [SerializeField, Min(0f)]
@@ -159,5 +160,10 @@ public class SceneLoader : MonoBehaviour
         isLoading = false;
 
         OnSceneLoaded?.Invoke(sceneName);
+    }
+
+    public void LoadCharacterSelection()
+    {
+        LoadScene(characterSelectionSceneName);
     }
 }
